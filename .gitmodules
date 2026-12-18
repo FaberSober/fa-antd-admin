@@ -20,7 +20,7 @@
 	branch = sb3
 [submodule "frontend/apps/admin/features/fa-admin-demo-pages"]
 	path = frontend/apps/admin/features/fa-admin-demo-pages
-	url = git@github.com:FaberSober/fa-admin-demo-pages.git
+	url = https://github.com/fa-ecosystem/fa-admin-demo-pages.git
 	branch = main
 [submodule "fa-disk"]
 	path = fa-disk
